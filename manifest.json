@@ -1,0 +1,60 @@
+{
+  "appName": "笔上米家",
+  "version": "0.6.2",
+  "appid": "8001234567482931",
+  "icon": "app_icon.png",
+  "quickjs": {
+    "version": "20200705",
+    "bigNum": false
+  },
+  "cert": {
+    "app.js": {
+      "size": 2629,
+      "md5": "368c569dcd8b93599e510a545a7d3ef2"
+    },
+    "diag.js": {
+      "size": 13994,
+      "md5": "8520bac3bc23b73beff16df6b3ec97ce"
+    },
+    "index.js": {
+      "size": 9774,
+      "md5": "373a1b02ef9c24c226dbbb73ddd76522"
+    },
+    "format-ab1f3a05.js": {
+      "size": 252,
+      "md5": "98771b39ad0e14cb6fdb2e4616e5f3b1"
+    },
+    "light.js": {
+      "size": 10714,
+      "md5": "a4a6629b3a89fda93dc57d7852ecabbb"
+    },
+    "keypad.js": {
+      "size": 4390,
+      "md5": "dc730a560c9125653d45e9e031020e0d"
+    },
+    "login.js": {
+      "size": 34648,
+      "md5": "3b8d7b1aadf0e3eb5c4ba9d12f4bbd0e"
+    },
+    "miot-3b768f8f.js": {
+      "size": 28010,
+      "md5": "3549de67550fe5060a8fa17aeca59bcf"
+    },
+    "prefs-2fd3df16.js": {
+      "size": 214,
+      "md5": "4e0ed030722dccfb3dd75db589eaf5fa"
+    },
+    "ToastMessage-096a0a80.js": {
+      "size": 130,
+      "md5": "7f1462b6424aea837877d94d28fc50b9"
+    },
+    "settings.js": {
+      "size": 5954,
+      "md5": "a8bab39132dbb0a97f0dba49cf8759a8"
+    },
+    "libs/libjsapi_httpjson.so": {
+      "size": 16908,
+      "md5": "eefce05bfecf2c37bc83e62668fe814c"
+    }
+  }
+}

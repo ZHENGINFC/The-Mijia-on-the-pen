@@ -1,0 +1,1 @@
+import{d as a,e as t}from"./miot-3b768f8f.js";const s="miwu.layout",n="2x2";async function o(){try{return"2x1"===await a(s)?"2x1":n}catch(a){return n}}async function r(a){await t(s,a)}export{n as D,o as l,r as s};

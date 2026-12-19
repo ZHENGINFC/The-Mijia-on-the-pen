@@ -1,0 +1,1 @@
+function t(t,f){const n=String(t||"");let u=0,e="";for(let t=0;t<n.length;t++){const r=n.charAt(t),o=/[\u4e00-\u9fa5\u3000-\u303f\uff00-\uffef]/.test(r)?2:1;if(u+o>f)return e+"…";u+=o,e+=r}return n}function f(f){return t(f,26)}export{f as d,t as f};
